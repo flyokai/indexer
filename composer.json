@@ -1,0 +1,20 @@
+{
+    "name": "flyokai/indexer",
+    "description": "Flyokai indexer",
+    "require": {
+        "flyokai/application": "dev-dev@dev"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "bootstrap.php",
+            "src/functions.php"
+        ],
+        "psr-4": {
+            "Flyokai\\Indexer\\": "src/"
+        }
+    }
+}
