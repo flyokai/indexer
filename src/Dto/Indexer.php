@@ -2,15 +2,15 @@
 
 namespace Flyokai\Indexer\Dto;
 
-use Flyokai\DataMate\Fragile;
+use Flyokai\DataMate\Draft;
 use Flyokai\DataMate\HasAltId;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\Indexer\IndexerStatus;
 
-class Indexer implements HasIdDto, HasAltId, Fragile
+class Indexer implements HasIdDto, HasAltId, Draft
 {
     use IndexerTrait;
-    use \Flyokai\DataMate\Helper\Fragile;
+    use \Flyokai\DataMate\Helper\Draft;
     private string $solidClassName = IndexerSolid::class;
     public function __construct(
         public readonly IndexerStatus $status,
