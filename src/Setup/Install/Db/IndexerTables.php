@@ -42,7 +42,7 @@ class IndexerTables extends AbstractStep
             ->addConstraint(new Constraint\PrimaryKey('indexer_id'))
             ->addConstraint(new Constraint\UniqueKey(
                 'indexer_code',
-                'FTSU_INDEXER__INDEXER_CODE'
+                'FLYOK_INDEXER__INDEXER_CODE'
             ))
         ;
 

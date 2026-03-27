@@ -11,7 +11,7 @@ class IndexerSolid implements HasIdDto, HasAltId, Solid
 {
     use IndexerTrait;
     use \Flyokai\DataMate\Helper\Solid;
-    private string $fragileClassName = Indexer::class;
+    private string $draftClassName = Indexer::class;
     public function __construct(
         public readonly IndexerStatus $status,
         public readonly string        $indexer_code,
