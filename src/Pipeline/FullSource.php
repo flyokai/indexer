@@ -10,12 +10,12 @@ use Laminas\Db\Sql\Sql;
 use Laminas\Db\Sql\Where;
 use Revolt\EventLoop;
 use Flyokai\Application\DB\ConnectionPool;
-use Wtsergo\AmpDataPipeline\DataItem\DataItem;
-use Wtsergo\AmpDataPipeline\DataSource;
-use Wtsergo\LaminasDbBulkUpdate\SelectConditionFactory;
-use Wtsergo\LaminasDbBulkUpdate\SelectRangeCondition;
-use Wtsergo\LaminasDbBulkUpdate\TableRangeConditionGenerator;
-use Wtsergo\LaminasDbBulkUpdate\TableRangeConditionGeneratorFactory;
+use Flyokai\AmpDataPipeline\DataItem\DataItem;
+use Flyokai\AmpDataPipeline\DataSource;
+use Flyokai\LaminasDbBulkUpdate\SelectConditionFactory;
+use Flyokai\LaminasDbBulkUpdate\SelectRangeCondition;
+use Flyokai\LaminasDbBulkUpdate\TableRangeConditionGenerator;
+use Flyokai\LaminasDbBulkUpdate\TableRangeConditionGeneratorFactory;
 
 class FullSource implements DataSource
 {

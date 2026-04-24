@@ -6,9 +6,9 @@ use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
 use Amp\Pipeline\ConcurrentIterator;
 use Amp\Pipeline\Internal\ConcurrentArrayIterator;
 use Amp\Pipeline\Pipeline;
-use Wtsergo\AmpDataPipeline\DataItem\DataItem;
-use Wtsergo\AmpDataPipeline\DataSource;
-use Wtsergo\LaminasDbBulkUpdate\SelectConditionFactory;
+use Flyokai\AmpDataPipeline\DataItem\DataItem;
+use Flyokai\AmpDataPipeline\DataSource;
+use Flyokai\LaminasDbBulkUpdate\SelectConditionFactory;
 
 class SourceFromIds implements DataSource
 {

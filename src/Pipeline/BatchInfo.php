@@ -2,7 +2,7 @@
 
 namespace Flyokai\Indexer\Pipeline;
 
-use Wtsergo\LaminasDbBulkUpdate\SelectCondition;
+use Flyokai\LaminasDbBulkUpdate\SelectCondition;
 
 class BatchInfo
 {

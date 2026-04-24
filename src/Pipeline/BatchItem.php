@@ -2,7 +2,7 @@
 
 namespace Flyokai\Indexer\Pipeline;
 
-use Wtsergo\AmpDataPipeline\DataItem\DataItemImpl;
+use Flyokai\AmpDataPipeline\DataItem\DataItemImpl;
 
 class BatchItem extends DataItemImpl
 {
