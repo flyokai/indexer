@@ -1,5 +1,7 @@
 # flyokai/indexer
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 Search/indexing framework with pipeline processing and atomic table swap.
 
 See [AGENTS.md](AGENTS.md) for detailed module knowledge.

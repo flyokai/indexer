@@ -1,5 +1,7 @@
 # flyokai/indexer
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 Search and indexing operations framework with pipeline-based data processing.
 
 ## Key Abstractions
