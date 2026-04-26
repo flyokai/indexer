@@ -2,7 +2,7 @@
     "name": "flyokai/indexer",
     "description": "Flyokai indexer",
     "require": {
-        "flyokai/application": "dev-dev@dev"
+        "flyokai/application": "<1"
     },
     "minimum-stability": "dev",
     "license": [
