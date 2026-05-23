@@ -2,7 +2,10 @@
 
 namespace Flyokai\Indexer\Indexer;
 
+use Amp\Injector\Meta\ParameterAttribute\ServiceParameter;
+use CuyZ\Valinor\MapperBuilder;
 use Flyokai\Application\Base\AbstractRepository;
+use Flyokai\Application\DB\InfraConnectionPool;
 use Flyokai\DataMate\HasIdDto;
 use Flyokai\Indexer\Dto\Indexer;
 use Flyokai\Indexer\Dto\IndexerSolid;
@@ -10,6 +13,13 @@ use Flyokai\Indexer\Setup\TableName;
 
 class IndexerRepositoryImpl extends AbstractRepository implements IndexerRepository
 {
+    public function __construct(
+        #[ServiceParameter] InfraConnectionPool $connectionPool,
+        MapperBuilder $mapperBuilder = new MapperBuilder
+    ) {
+        parent::__construct($connectionPool, $mapperBuilder);
+    }
+
     public function tableName(): string
     {
         return TableName::INDEXER->value;
