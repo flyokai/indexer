@@ -9,7 +9,7 @@ use Amp\Pipeline\Queue;
 use Laminas\Db\Sql\Sql;
 use Laminas\Db\Sql\Where;
 use Revolt\EventLoop;
-use Flyokai\Application\DB\ConnectionPool;
+use Flyokai\ApplicationCore\DB\ConnectionPool;
 use Flyokai\AmpDataPipeline\DataItem\DataItem;
 use Flyokai\AmpDataPipeline\DataSource;
 use Flyokai\LaminasDbBulkUpdate\SelectConditionFactory;
